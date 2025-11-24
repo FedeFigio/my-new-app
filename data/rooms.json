@@ -1,0 +1,225 @@
+{
+  "rooms": {
+    "A": [
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "A1",
+        "name": "A1",
+        "type": "Camera Matrimoniale",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "A2",
+        "name": "A2",
+        "type": "Camera Singola",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "A3",
+        "name": "A3",
+        "type": "Camera Doppia",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "A4",
+        "name": "A4",
+        "type": "Camera Matrimoniale",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "A5",
+        "name": "A5",
+        "type": "Camera Singola",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "A6",
+        "name": "A6",
+        "type": "Camera Doppia",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "A7",
+        "name": "A7",
+        "type": "Camera Matrimoniale",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "A8",
+        "name": "A8",
+        "type": "Camera Singola",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "A9",
+        "name": "A9",
+        "type": "Camera Doppia",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "A10",
+        "name": "A10",
+        "type": "Camera Matrimoniale",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "A11",
+        "name": "A11",
+        "type": "Camera Singola",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "A12",
+        "name": "A12",
+        "type": "Camera Doppia",
+        "price": 0,
+        "status": "status esempio"
+      }
+
+    ],
+    "B": [
+           {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+            "id": "B1",
+        "name": "A1",
+        "type": "Camera Matrimoniale",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "B2",
+        "name": "A2",
+        "type": "Camera Singola",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "B3",
+        "name": "A3",
+        "type": "Camera Doppia",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "B4",
+        "name": "A4",
+        "type": "Camera Matrimoniale",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "B5",
+        "name": "A5",
+        "type": "Camera Singola",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "B6",
+        "name": "A6",
+        "type": "Camera Doppia",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "B7",
+        "name": "A7",
+        "type": "Camera Matrimoniale",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "B8",
+        "name": "A8",
+        "type": "Camera Singola",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "B9",
+        "name": "A9",
+        "type": "Camera Doppia",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "B10",
+        "name": "A10",
+        "type": "Camera Matrimoniale",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "B11",
+        "name": "A11",
+        "type": "Camera Singola",
+        "price": 0,
+        "status": "status esempio"
+      },
+      {
+        "maxGuests":"2",
+        "currentBookings":["",""],
+        "id": "B12",
+        "name": "A12",
+        "type": "Camera Doppia",
+        "price": 0,
+        "status": "status esempio"
+      }
+    ]
+  }
+}

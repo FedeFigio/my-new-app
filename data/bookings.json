@@ -1,0 +1,47 @@
+{
+	"bookingsEXAMPLE": [
+		{
+			"id": "bkg_101",
+			"roomId": "A1",
+			"name": "Giulia Bianchi",
+			"start_date": "2025-11-10T15:00:00Z",
+			"end_date": "2025-11-12T09:30:00Z",
+			"notes": "completed",
+			"isTeamLeader": false
+		}
+	],
+	"bookings": [
+		{
+			"name": "marina",
+			"notes": "note",
+			"start_date": "1990-10-15",
+			"end_date": "1990-10-18",
+			"roomId": "A10",
+			"id": "bkg_1762949647190"
+		},
+		{
+			"name": "sss",
+			"notes": "ffff",
+			"start_date": "2025-11-07",
+			"end_date": "2025-11-16",
+			"roomId": "A11",
+			"id": "bkg_1762949737598"
+		},
+		{
+			"name": "asas",
+			"notes": "sadasdas",
+			"start_date": "2025-11-07",
+			"end_date": "2025-11-14",
+			"roomId": "B4",
+			"id": "bkg_1762949938021"
+		},
+		{
+			"name": "aaa",
+			"notes": "",
+			"start_date": "",
+			"end_date": "",
+			"roomId": "B2",
+			"id": "bkg_1762950104779"
+		}
+	]
+}
